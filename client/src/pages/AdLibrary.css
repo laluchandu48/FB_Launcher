@@ -1,0 +1,135 @@
+.ad-library-search {
+  margin-bottom: 24px;
+}
+
+.search-inputs {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.ad-library-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.ad-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ad-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.ad-card-header {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.ad-page-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ad-page-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.ad-page-name {
+  font-weight: 600;
+  color: var(--gray-900);
+  font-size: 14px;
+}
+
+.ad-meta {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-top: 2px;
+}
+
+.ad-creative {
+  width: 100%;
+  background: var(--gray-50);
+}
+
+.ad-creative img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ad-content {
+  padding: 16px;
+}
+
+.ad-headline {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.ad-description {
+  font-size: 14px;
+  color: var(--gray-700);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.ad-cta {
+  margin-top: 12px;
+}
+
+.ad-actions {
+  padding: 12px 16px;
+  border-top: 1px solid var(--gray-100);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ad-footer {
+  padding: 12px 16px;
+  background: var(--gray-50);
+  border-top: 1px solid var(--gray-100);
+}
+
+.ad-platform {
+  font-size: 12px;
+  color: var(--gray-600);
+}
+
+@media (max-width: 768px) {
+  .search-inputs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-inputs .form-group {
+    flex: 1 !important;
+  }
+
+  .ad-library-results {
+    grid-template-columns: 1fr;
+  }
+}

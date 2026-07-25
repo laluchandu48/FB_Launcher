@@ -1,0 +1,289 @@
+.integrations-page { animation: fadeIn 0.3s ease; }
+
+/* ── Connection Card ── */
+.fb-connection-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e4e6eb;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.fb-card-left { display: flex; align-items: center; gap: 16px; }
+.fb-icon-wrap {
+  width: 52px; height: 52px; border-radius: 12px;
+  background: #1877f2; display: flex; align-items: center;
+  justify-content: center; box-shadow: 0 4px 12px rgba(24,119,242,0.25);
+}
+.fb-card-title { font-size: 16px; font-weight: 600; color: #1c1e21; margin-bottom: 3px; }
+.fb-card-sub { font-size: 13px; color: #65676b; }
+.fb-card-right { display: flex; align-items: center; gap: 12px; }
+
+.btn-fb-connect {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #1877f2; color: #fff; border: none;
+  padding: 10px 20px; border-radius: 6px; font-size: 14px;
+  font-weight: 600; cursor: pointer; transition: all 0.2s;
+}
+.btn-fb-connect:hover { background: #166fe5; transform: translateY(-1px); }
+
+.btn-disconnect {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #fff; color: #e4405f; border: 1px solid #e4405f;
+  padding: 8px 14px; border-radius: 6px; font-size: 13px;
+  font-weight: 500; cursor: pointer; transition: all 0.2s;
+}
+.btn-disconnect:hover { background: #fff0f2; }
+
+/* ── Profile Banner ── */
+.profile-banner {
+  display: flex; align-items: center; gap: 20px;
+  background: linear-gradient(135deg, #1877f2 0%, #0d5fd4 100%);
+  border-radius: 10px; padding: 24px 28px; margin-bottom: 20px;
+  color: #fff;
+}
+.profile-avatar-lg {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: rgba(255,255,255,0.25); display: flex;
+  align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 700; border: 3px solid rgba(255,255,255,0.5);
+  flex-shrink: 0;
+}
+.profile-banner-info { flex: 1; }
+.profile-banner-name { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.profile-banner-email { font-size: 13px; opacity: 0.85; margin-bottom: 2px; }
+.profile-banner-id { font-size: 11px; opacity: 0.65; font-family: monospace; }
+.profile-banner-stats { display: flex; gap: 28px; }
+.pbs-item { text-align: center; }
+.pbs-num { font-size: 24px; font-weight: 700; }
+.pbs-label { font-size: 11px; opacity: 0.8; margin-top: 2px; }
+
+/* ── Tabs ── */
+.fb-tabs-section {
+  background: #fff; border: 1px solid #e4e6eb;
+  border-radius: 10px; overflow: hidden; margin-bottom: 20px;
+}
+.fb-tabs {
+  display: flex; border-bottom: 1px solid #e4e6eb;
+  background: #f7f8fa;
+}
+.fb-tab {
+  display: flex; align-items: center; gap: 7px;
+  padding: 14px 20px; border: none; background: transparent;
+  font-size: 14px; font-weight: 500; color: #65676b;
+  cursor: pointer; border-bottom: 3px solid transparent;
+  transition: all 0.2s; margin-bottom: -1px;
+}
+.fb-tab:hover { color: #1877f2; background: #eef2ff; }
+.fb-tab.active { color: #1877f2; border-bottom-color: #1877f2; background: #fff; font-weight: 600; }
+
+.tab-content { padding: 20px 24px; }
+.tab-desc { font-size: 13px; color: #65676b; margin-bottom: 16px; }
+
+/* ── Items Grid ── */
+.items-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+
+.fb-item-card {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 16px; border: 1px solid #e4e6eb;
+  border-radius: 8px; background: #fff; transition: all 0.2s;
+}
+.fb-item-card:hover { border-color: #1877f2; box-shadow: 0 2px 8px rgba(24,119,242,0.08); }
+.fb-item-icon {
+  width: 40px; height: 40px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.fb-item-info { flex: 1; min-width: 0; }
+.fb-item-name { font-size: 14px; font-weight: 600; color: #1c1e21; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fb-item-id { font-size: 11px; font-family: monospace; color: #8a8d91; margin-top: 2px; }
+.fb-item-meta { font-size: 11px; color: #65676b; margin-top: 2px; }
+
+.fb-item-toggle { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.sync-label { font-size: 11px; font-weight: 600; color: #8a8d91; width: 36px; }
+.sync-label.active { color: #42b72a; }
+
+/* ── Help Card ── */
+.help-card {
+  background: #fff; border: 1px solid #e4e6eb;
+  border-radius: 10px; padding: 24px; max-width: 600px;
+}
+.help-card-header {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 15px; font-weight: 600; color: #1c1e21;
+  margin-bottom: 16px; padding-bottom: 12px;
+  border-bottom: 1px solid #e4e6eb;
+}
+.help-steps {
+  padding-left: 18px; margin: 0 0 16px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.help-steps li { font-size: 13px; color: #444; line-height: 1.5; }
+.help-steps a { color: #1877f2; font-weight: 500; text-decoration: none; }
+.help-steps a:hover { text-decoration: underline; }
+.perm-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.perm-badges code {
+  background: #f0f2f5; padding: 3px 8px; border-radius: 4px;
+  font-size: 11px; color: #1877f2; border: 1px solid #e4e6eb;
+}
+.help-tip {
+  display: flex; align-items: center; gap: 8px;
+  background: #fff8e1; border: 1px solid #ffe082;
+  border-radius: 6px; padding: 10px 14px;
+  font-size: 12.5px; color: #5d4037;
+}
+.help-tip code { background: #ffe082; padding: 1px 5px; border-radius: 3px; }
+
+/* ── App ID Row ── */
+.app-id-row {
+  display: flex; align-items: center; gap: 10px;
+  background: #f7f8fa; border: 1px solid #e4e6eb;
+  border-radius: 8px; padding: 10px 16px; margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.app-id-input {
+  border: 1px solid #e4e6eb; border-radius: 6px;
+  padding: 6px 10px; font-size: 13px; width: 220px;
+  outline: none; background: #fff;
+}
+.app-id-input:focus { border-color: #1877f2; }
+
+/* ── Link Button ── */
+.link-btn {
+  background: none; border: none; color: #1877f2;
+  font-size: 13px; font-weight: 500; cursor: pointer;
+  text-decoration: underline; padding: 0;
+}
+.link-btn:hover { color: #166fe5; }
+
+/* ── App ID Section ── */
+.appid-section {
+  background: #fff; border: 1px solid #e4e6eb;
+  border-radius: 10px; padding: 16px 20px; margin-bottom: 20px;
+}
+.appid-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.appid-label { font-size: 13px; font-weight: 600; color: #1c1e21; white-space: nowrap; }
+.appid-input {
+  border: 1px solid #e4e6eb; border-radius: 6px;
+  padding: 7px 12px; font-size: 13px; width: 230px;
+  outline: none; background: #f7f8fa;
+}
+.appid-input:focus { border-color: #1877f2; background: #fff; }
+.appid-hint-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: none; border: 1px solid #e4e6eb; border-radius: 6px;
+  padding: 6px 12px; font-size: 12px; color: #1877f2;
+  cursor: pointer; font-weight: 500;
+}
+.appid-hint-btn:hover { background: #f0f2f5; }
+.appid-hint {
+  margin-top: 14px; padding-top: 14px;
+  border-top: 1px solid #e4e6eb;
+  font-size: 13px; color: #444;
+}
+.appid-hint ol { padding-left: 18px; margin: 0 0 0; display: flex; flex-direction: column; gap: 6px; }
+.appid-hint li { line-height: 1.5; }
+.appid-hint a { color: #1877f2; text-decoration: none; font-weight: 500; }
+.appid-hint a:hover { text-decoration: underline; }
+.appid-hint code { background: #f0f2f5; padding: 2px 6px; border-radius: 4px; font-size: 11px; }
+
+/* ── Token button ── */
+.btn-token-manual {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #fff; border: 1px solid #1877f2; color: #1877f2;
+  width: 38px; height: 38px; border-radius: 6px; cursor: pointer;
+  transition: all 0.2s; flex-shrink: 0;
+}
+.btn-token-manual:hover { background: #e7f3ff; }
+
+/* ── Link Button ── */
+.link-btn {
+  background: none; border: none; color: #1877f2;
+  font-size: 13px; font-weight: 500; cursor: pointer;
+  text-decoration: underline; padding: 0;
+}
+.link-btn:hover { color: #166fe5; }
+
+/* ── No Data ── */
+.no-data-box {
+  padding: 32px; text-align: center;
+  border: 1px dashed #e4e6eb; border-radius: 8px;
+  color: #8a8d91; font-size: 13px; background: #f7f8fa;
+}
+.no-data-box code { background: #e4e6eb; padding: 2px 6px; border-radius: 3px; font-size: 11px; }
+
+/* ── Facebook Login Modal ── */
+.fb-modal-overlay { background: rgba(0,0,0,0.65); backdrop-filter: blur(4px); z-index: 9999; }
+
+.fb-login-modal {
+  background: #fff; width: 100%; max-width: 440px;
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3);
+  animation: popIn 0.25s cubic-bezier(0.34,1.56,0.64,1);
+}
+.fb-modal-header {
+  background: #1877f2; color: #fff;
+  padding: 18px 24px; display: flex; align-items: center; gap: 14px;
+}
+.fb-modal-logo {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: #fff; color: #1877f2; display: flex;
+  align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 900; padding-bottom: 3px;
+  font-family: Georgia, serif;
+}
+.fb-modal-title { font-size: 17px; font-weight: 700; }
+.fb-modal-sub { font-size: 12px; opacity: 0.85; margin-top: 2px; }
+
+.fb-modal-body { padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+
+.fb-access-info {
+  background: #f0f2f5; border-radius: 8px; padding: 14px 16px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.fb-access-row { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #1c1e21; }
+
+.btn-fb-blue-full {
+  width: 100%; padding: 12px; background: #1877f2; color: #fff;
+  border: none; border-radius: 6px; font-size: 14px; font-weight: 600;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  gap: 8px; transition: background 0.2s;
+}
+.btn-fb-blue-full:hover { background: #166fe5; }
+
+.btn-fb-gray-full {
+  width: 100%; padding: 11px; background: #e4e6eb; color: #4b4f56;
+  border: none; border-radius: 6px; font-size: 14px; font-weight: 600;
+  cursor: pointer; transition: background 0.2s;
+}
+.btn-fb-gray-full:hover { background: #d8dadf; }
+
+.fb-connecting-state {
+  padding: 40px 24px; display: flex; flex-direction: column;
+  align-items: center; gap: 14px; text-align: center;
+}
+.fb-connecting-state p { font-size: 15px; font-weight: 600; color: #1c1e21; margin: 0; }
+
+.fb-modal-footer {
+  background: #f0f2f5; padding: 10px;
+  text-align: center; font-size: 11px; color: #8a8d91;
+  border-top: 1px solid #e4e6eb;
+}
+
+/* ── Switch ── */
+.switch { position: relative; display: inline-block; width: 40px; height: 22px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; cursor: pointer; inset: 0; background: #ccc; transition: .3s; }
+.slider:before { position: absolute; content: ""; height: 16px; width: 16px; left: 3px; bottom: 3px; background: white; transition: .3s; }
+input:checked + .slider { background: #1877f2; }
+input:checked + .slider:before { transform: translateX(18px); }
+.slider.round { border-radius: 22px; }
+.slider.round:before { border-radius: 50%; }
+
+/* ── Animations ── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes popIn { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: scale(1); } }
+.spin { animation: spinAnim 1s linear infinite; }
+@keyframes spinAnim { to { transform: rotate(360deg); } }
